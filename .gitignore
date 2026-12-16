@@ -1,3 +1,4 @@
 results/*.tmp
 __pycache__/
 *.pyc
+.idea/
