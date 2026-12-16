@@ -23,10 +23,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install --index-url https://download.pytorch.org/whl/cpu torch
 #          pip install torch --index-url https://download.pytorch.org/whl/cu121
-          pip install pandas numpy
+          pip install pandas numpy pytest
 
       - name: Byte-compile
         run: python -m compileall -q -f lstm_return_forecast.py
+
+      - name: Unit tests (split invariants, leakage, edge cases)
+        run: python -m pytest -q
 
       - name: Smoke run (bundled CSV, 3 epochs)
         run: python lstm_return_forecast.py --csv data/aapl_daily.csv --epochs 3 --out-dir /tmp/lstm_smoke
