@@ -1,0 +1,4 @@
+torch>=2.2
+pandas>=2.0
+numpy>=1.26
+yfinance>=0.2   # optional live download; bundled data/aapl_daily.csv works offline

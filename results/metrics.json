@@ -1,0 +1,68 @@
+{
+  "config": {
+    "csv": "data/aapl_daily.csv",
+    "ticker": "AAPL",
+    "lookback": 20,
+    "hidden": 32,
+    "layers": 2,
+    "epochs": 80,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 12,
+    "seed": 42
+  },
+  "split": {
+    "returns_rows": 2985,
+    "window_start": "2015-02-02",
+    "window_end": "2026-12-14",
+    "train_cutoff": "2023-05-18",
+    "val_cutoff": "2025-03-04",
+    "purged_train_val": [
+      "2023-05-19",
+      "2023-06-16"
+    ],
+    "purged_val_test": [
+      "2025-03-05",
+      "2025-04-01"
+    ],
+    "lookback": 20,
+    "embargo": 20
+  },
+  "data_rows": 3005,
+  "best_epoch": 19,
+  "val": {
+    "rmse": 0.013837416656315327,
+    "mae": 0.010220772586762905,
+    "r2": 0.00425041441789531,
+    "ic": 0.07417065723544053,
+    "direction_accuracy": 0.5433255269320844,
+    "n": 428
+  },
+  "test": {
+    "rmse": 0.01848520338535309,
+    "mae": 0.012279744260013103,
+    "r2": -0.006781673325654269,
+    "ic": 0.12431365737942669,
+    "direction_accuracy": 0.5,
+    "n": 428
+  },
+  "baselines_test": {
+    "zero_forecast": {
+      "rmse": 0.01844724826514721,
+      "mae": 0.012133338488638401,
+      "r2": -0.002651387975498576,
+      "ic": 0.0,
+      "direction_accuracy": 0.0,
+      "n": 428
+    },
+    "train_mean_forecast": {
+      "rmse": 0.018423018977046013,
+      "mae": 0.012106191366910934,
+      "r2": -1.928505975135053e-05,
+      "ic": 0.0,
+      "direction_accuracy": 0.5233644859813084,
+      "n": 428
+    }
+  }
+}
